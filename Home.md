@@ -4,7 +4,7 @@
 ```java
 
                 Error starting ApplicationContext. To display the auto-configuration report re-run your application with 'debug' enabled.
-2016-11-19 12:29:04.581 ERROR 9464 --- [           main] o.s.b.d.LoggingFailureAnalysisReporter   : 
+2016-11-20 12:29:04.581 ERROR 9464 --- [           main] o.s.b.d.LoggingFailureAnalysisReporter   : 
 
 ***************************
 APPLICATION FAILED TO START
