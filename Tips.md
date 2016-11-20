@@ -38,7 +38,7 @@ public class AppConfiguration {
 ```  
 
 #4. Build 
-To be build the application for specific environment you have to provide the profile. 
+To be the application for specific environment you have to provide the profile. 
 In eclispe cfr image sent
 
 #5. Exo
