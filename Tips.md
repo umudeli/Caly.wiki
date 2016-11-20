@@ -10,7 +10,8 @@ The Caly project use the following technology
 #2.Assembly
 
 A script bat or sh must launch the caly batch application.
-The structure of the application directorylook like this 
+The structure of the application directorylook like this.
+ 
 Caly 
 -	Input ( data input folder )
 -	Output ( equivalent to log)
@@ -21,11 +22,13 @@ Caly
 --> The plugin ```java maven-assembly-plugin ```  help to create a zip/tar containing the desired structure for deployment
 
 #3.Environment 
+
 Environnment system are often use for various raison. The projet is also configured to use system environment. 
 --> set OS env --> SelLocalEnv.bat (Windows)
 
 The application-{profile}.properties use OS env and other variables. 
 Profiles are defined in the pom.xml. 
+
 The configuration is done in AppConfiguration.java:
 ```java
 @Configuration
@@ -35,7 +38,7 @@ public class AppConfiguration {
 
 4. Build 
 To be build the application for specific environment you have to provide the profile. 
-In eclispe :+1: 
+In eclispe cfr image sent
 
 5. Exo
 
