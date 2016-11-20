@@ -30,17 +30,18 @@ The application-{profile}.properties use OS env and other variables.
 Profiles are defined in the pom.xml. 
 
 The configuration is done in AppConfiguration.java:
+
 ```java
 @Configuration
 @PropertySource("application-${spring.profiles.active}.properties")
 public class AppConfiguration {
-	```  
+```  
 
-4. Build 
+#4. Build 
 To be build the application for specific environment you have to provide the profile. 
 In eclispe cfr image sent
 
-5. Exo
+#5. Exo
 
 A unit test has been created to test the EnvelopeProperties. 
 Can you create a unit test to test if a placeholder in application.properties is working well ? 
@@ -49,5 +50,5 @@ ex :
 ```java
 app.name=MyApp
 app.description=${app.name}
-	``` 
-In the test, you can display the app.description
+``` 
+In the test, you can display the app.description.
