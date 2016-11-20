@@ -37,3 +37,14 @@ public class AppConfiguration {
 To be build the application for specific environment you have to provide the profile. 
 In eclispe :+1: 
 
+5. Exo
+
+A unit test has been created to test the EnvelopeProperties. 
+Can you create a unit test to test if a placeholder in application.properties is working well ? 
+
+ex :  
+```java
+app.name=MyApp
+app.description=${app.name}
+	``` 
+In the test, you can display the app.description
