@@ -57,7 +57,6 @@ https://github.com/spring-projects/spring-boot/issues/5423
 ```java
 http://docs.spring.io/spring-boot/docs/current/reference/html/using-boot-auto-configuration.html
 
-https://geowarin.github.io/understanding-spring-boot.html
  ```
 
 
