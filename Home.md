@@ -42,6 +42,8 @@ Add primary datasource where all the spring bacth metadata will be stored.
 
 http://docs.spring.io/spring-framework/docs/4.2.x/spring-framework-reference/html/transaction.html
 
+http://www.codingpedia.org/jhadesdev/how-does-spring-transactional-really-work/
+
 https://github.com/spring-projects/spring-boot/issues/5423
  ```
 
