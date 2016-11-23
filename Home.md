@@ -35,3 +35,19 @@ You have however to configure yaur @Primary datasource in case of multi-datasour
 
 # # 3. No datasoucre found for Spring batch 
 
+Add primary datasource where all the spring bacth metadata will be stored.  
+
+# # 4. Transaction Management Spring boot
+```java
+https://github.com/spring-projects/spring-boot/issues/5423
+ ```
+
+# # 5. Spring boot DEBUG 
+```java
+http://docs.spring.io/spring-boot/docs/current/reference/html/using-boot-auto-configuration.html
+
+https://geowarin.github.io/understanding-spring-boot.html
+ ```
+
+
+
