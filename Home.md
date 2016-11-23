@@ -1,5 +1,11 @@
 # Tips for Spring boot used with spring batch (JavaConfig) and Spring integration 
-# # 1. Spring boot failing to start because no database is provided
+
+# # 1. How spring boot work ?
+```java
+https://geowarin.github.io/understanding-spring-boot.html
+```
+
+# # 2. Spring boot failing to start because no database is provided
 
 ```java
 
@@ -27,17 +33,17 @@ Cannot determine embedded database driver class for database type NONE
 
 You have however to configure yaur @Primary datasource in case of multi-datasources case.
 
-# # 2. Spring boot failing: NoUniqueBeanDefinitionException: No qualifying bean of type
+# # 3. Spring boot failing: NoUniqueBeanDefinitionException: No qualifying bean of type
 
 - Missing configuration somehow 
 - @Primary keyword missing often  for specific bean where autoconfiguration is enabled. 
 
 
-# # 3. No datasoucre found for Spring batch 
+# # 4 No datasoucre found for Spring batch 
 
 Add primary datasource where all the spring bacth metadata will be stored.  
 
-# # 4. Transaction Management Spring boot
+# # 5. Transaction Management Spring boot
 ```java
 
 http://docs.spring.io/spring-framework/docs/4.2.x/spring-framework-reference/html/transaction.html
@@ -47,7 +53,7 @@ http://www.codingpedia.org/jhadesdev/how-does-spring-transactional-really-work/
 https://github.com/spring-projects/spring-boot/issues/5423
  ```
 
-# # 5. Spring boot DEBUG 
+# # 6. Spring boot DEBUG 
 ```java
 http://docs.spring.io/spring-boot/docs/current/reference/html/using-boot-auto-configuration.html
 
