@@ -39,6 +39,9 @@ Add primary datasource where all the spring bacth metadata will be stored.
 
 # # 4. Transaction Management Spring boot
 ```java
+
+http://docs.spring.io/spring-framework/docs/4.2.x/spring-framework-reference/html/transaction.html
+
 https://github.com/spring-projects/spring-boot/issues/5423
  ```
 
