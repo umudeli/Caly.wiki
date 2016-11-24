@@ -59,5 +59,11 @@ http://docs.spring.io/spring-boot/docs/current/reference/html/using-boot-auto-co
 
  ```
 
+# # 6. Creating your own auto-configuration
 
+```java
+http://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-developing-auto-configuration.html
+
+
+ ```
 
